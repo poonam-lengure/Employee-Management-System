@@ -1,6 +1,5 @@
 # Employee-Management-System
-Employee Management System using Python and MySQL
-
+Employee Management System using Python and MySQL CRUD Operations
 
 ## Project Description
 
